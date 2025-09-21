@@ -1,0 +1,35 @@
+NAME_0	NAME_1	KODE	Komoditas_A	Klaster_A	Komoditas_B	Klaster_B	warna1
+Indonesia	Bangka Belitung	19	67	orange	21	lightgreen	#ffdab9
+Indonesia	Gorontalo	75	44	orange	456	green	#ffdab9
+Indonesia	Riau	14	67	orange	3235	purple	#ffdab9
+Indonesia	Jakarta Raya	31	32	orange	12	lightgreen	#ffdab9
+Indonesia	Kepulauan Riau	21	9	lightgreen	4	pink	#ffdab9
+Indonesia	Sulawesi Selatan	73	64	orange	2345	purple	#ffdab9
+Indonesia	Sumatera Selatan	16	3	lightgreen	234	green	#ffdab9
+Indonesia	Kalimantan Barat	61	4	lightgreen	355	green	#ffdab9
+Indonesia	Aceh	11	5	lightgreen	13	lightgreen	#ffdab9
+Indonesia	Bengkulu	17	46	orange	3	pink	#ffdab9
+Indonesia	Lampung	18	78	orange	563	green	#ffdab9
+Indonesia	Jawa Tengah	33	124	red	634	green	#ffdab9
+Indonesia	Nusa Tenggara Barat	52	124	red	534	green	#ffdab9
+Indonesia	Sumatera Utara	12	3	lightgreen	556	green	#ffdab9
+Indonesia	Jambi	15	43	orange	2312	purple	#ffdab9
+Indonesia	Banten	36	45	orange	5	pink	#ffdab9
+Indonesia	Jawa Timur	35	66	orange	345	green	#ffdab9
+Indonesia	Yogyakarta	34	32	orange	623	green	#ffdab9
+Indonesia	Kalimantan Selatan	63	13	orange	566	green	#ffdab9
+Indonesia	Sulawesi Utara	71	67	orange	432	green	#ffdab9
+Indonesia	Kalimantan Utara	65	90	orange	622	green	#ffdab9
+Indonesia	Sulawesi Barat	76	63	orange	1	pink	#ffdab9
+Indonesia	Maluku Utara	82	212	red	5	pink	#ffdab9
+Indonesia	Kalimantan Tengah	62	12	orange	5	pink	#ffdab9
+Indonesia	Nusa Tenggara Timur	53	356	red	6	pink	#ffdab9
+Indonesia	Papua Barat	92	45	orange	6	pink	#ffdab9
+Indonesia	Jawa Barat	32	66	orange	7	pink	#ffdab9
+Indonesia	Sulawesi Tenggara	74	64	orange	2246	purple	#ffdab9
+Indonesia	Sumatera Barat	13	55	orange	2	pink	#ffdab9
+Indonesia	Papua	91	35	orange	23	lightgreen	#ffdab9
+Indonesia	Kalimantan Timur	64	76	orange	335	green	#ffdab9
+Indonesia	Maluku	81	233	red	523	green	#ffdab9
+Indonesia	Bali	51	24	orange	1135	purple	#ffdab9
+Indonesia	Sulawesi Tengah	72	6	lightgreen	23	lightgreen	#ffdab9

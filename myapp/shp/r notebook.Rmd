@@ -1,0 +1,61 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+
+
+```{r}
+
+
+list.files()
+
+
+```
+
+
+```{r}
+
+ 
+  shp_peta_indonesia <- st_read("prov.shp") 
+ 
+  
+
+
+```
+
+
+
+```{r}
+
+warna = topo.colors(34)
+    
+    leaflet(shp_peta_indonesia) %>%
+      addTiles() %>%  
+      setView(lng = 113.921327, lat = -0.789275, zoom = 05) %>%
+      addPolygons(
+        color = ~ warna,
+        weight = 2,
+        opacity = 1,
+        dashArray = "3",
+        fillOpacity = 0.7
+        
+        
+      )
+        
+        
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
